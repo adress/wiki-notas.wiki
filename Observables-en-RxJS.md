@@ -1,5 +1,3 @@
-# Observables en RxJS
-
 Los observables en RxJS son flujos unidireccionales de datos o eventos a los cuales se pueden suscribir observadores. Estos flujos siguen una lógica "cold", lo que significa que el flujo inicia solo cuando hay al menos un suscriptor.
 
 ## Tipos Especiales de Observables
